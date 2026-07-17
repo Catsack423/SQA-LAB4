@@ -35,7 +35,9 @@ public class Lab42Test {
 
         if (fitnessLevel == null) {
             assertThrows(IllegalArgumentException.class, () -> {
-                new HealthIndexScore(vo2, rhr, hrr);
+
+                hindex = new HealthIndexScore(vo2, rhr, hrr);
+                System.err.println(name+":"+hindex.getFitnessLevel() + " " + hindex.getTotalScore());
             });
             return;
         }
