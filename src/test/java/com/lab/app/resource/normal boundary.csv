@@ -1,0 +1,14 @@
+Test Case ID,VO2 Max,RHR,HRR,Expected Fitness Level,Expected Score
+TC001,50,130,15,Standard,7
+TC002,1,130,15,Poor,4
+TC003,2,130,15,Poor,4
+TC004,99,130,15,Standard,9
+TC005,100,130,15,Standard,9
+TC006,50,40,15,Standard,11
+TC007,50,41,15,Standard,11
+TC008,50,219,15,Standard,7
+TC009,50,220,15,Standard,7
+TC010,50,130,1,Poor,5
+TC011,50,130,2,Poor,5
+TC012,50,130,29,Standard,9
+TC013,50,130,30,Standard,9
